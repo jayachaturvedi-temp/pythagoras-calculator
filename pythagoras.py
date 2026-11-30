@@ -1,13 +1,18 @@
 import math
 
-var1 = int(input("Enter first number: "))
-var2 = int(input("Enter second number: "))
+# Ask the user to enter the lengths of the two shorter sides
+side_a = float(input("Enter the length of the first side: "))
+side_b = float(input("Enter the length of the second side: "))
 
-var3 = var1 ** 2
-var4 = var2 ** 2
+# Calculate the square of each side
+side_a_squared = side_a ** 2
+side_b_squared = side_b ** 2
 
-var5 = var3 + var4
+# Add the squared values together
+sum_of_squares = side_a_squared + side_b_squared
 
-var6 = math.sqrt(var5)
+# Calculate the square root to find the hypotenuse
+hypotenuse = math.sqrt(sum_of_squares)
 
-print(var6)
+# Display the result
+print("The length of the hypotenuse is:", hypotenuse)
